@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"retaildesignblog.net","fetchedAt":1795958135829,"discoveredAt":1795958118513,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"retaildesignblog.net","fetchedAt":1796035097113,"discoveredAt":1796035079088,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Aesop-store-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Aesop-store-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1796035097113},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Electric-Studio-by-Sony-Music-by-Ewa-Latoszek-Architecture-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Electric-Studio-by-Sony-Music-by-Ewa-Latoszek-Architecture-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1796035097113},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Ground-State-by-Maayasthra-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Ground-State-by-Maayasthra-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1795806729311},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Nakupuna-Companies-Office-by-OTJ-Architects-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Nakupuna-Companies-Office-by-OTJ-Architects-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1795806729311},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Carhartt-WIP-store-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Carhartt-WIP-store-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1795806729311},
