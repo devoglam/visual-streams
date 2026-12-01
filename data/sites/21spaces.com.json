@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"21spaces.com","fetchedAt":1796034956470,"discoveredAt":1796034954901,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"21spaces.com","fetchedAt":1796114282126,"discoveredAt":1796114280279,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1796039529723-JBS5QTW6HU5D1TF9JD43/21+Spaces+Triona+Low+Res-22+copy+2.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1796039529723-JBS5QTW6HU5D1TF9JD43/21+Spaces+Triona+Low+Res-22+copy+2.jpg?format=2500w","page":"https://www.21spaces.com/","title":"21 Spaces Triona Low Res-22 copy 2.jpg","firstSeen":1796114282126},
+  {"src":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1796039693642-75B5QKZ36EF8M8K8FKSN/21+Spaces+Batch+House+1.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1796039693642-75B5QKZ36EF8M8K8FKSN/21+Spaces+Batch+House+1.jpg?format=2500w","page":"https://www.21spaces.com/","title":"21 Spaces Batch House 1.jpg","firstSeen":1796114282126},
   {"src":"http://static1.squarespace.com/static/5a6b40e090bade3c4582dbbf/t/6ad65b7598cf9369432e3fab/1792433013716/AB9685A0-2DD8-42AF-A47B-B32A3D19AFAE.png?format=1000w","full":"http://static1.squarespace.com/static/5a6b40e090bade3c4582dbbf/t/6ad65b7598cf9369432e3fab/1792433013716/AB9685A0-2DD8-42AF-A47B-B32A3D19AFAE.png?format=2500w","page":"https://www.21spaces.com/","title":null,"firstSeen":1794507195906},
   {"src":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1767627933633-ICY0U5LIJNRZOIO9S2C9/Screenshot+2026-01-05+at+14.40.56.png?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1767627933633-ICY0U5LIJNRZOIO9S2C9/Screenshot+2026-01-05+at+14.40.56.png?format=2500w","page":"https://www.21spaces.com/","title":"Screenshot 2026-01-05 at 14.40.56.png","firstSeen":1794507195906},
   {"src":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1667985964172-JCCHG0OIMXGY78STDIV2/ArmadaHotel_OceanBar_RuthMaria_12.jpeg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5a6b40e090bade3c4582dbbf/1667985964172-JCCHG0OIMXGY78STDIV2/ArmadaHotel_OceanBar_RuthMaria_12.jpeg?format=2500w","page":"https://www.21spaces.com/","title":"ArmadaHotel_OceanBar_RuthMaria_12.jpeg","firstSeen":1794507195906},
