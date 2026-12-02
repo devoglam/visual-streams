@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"retaildesignblog.net","fetchedAt":1796114444745,"discoveredAt":1796114422379,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"retaildesignblog.net","fetchedAt":1796188890171,"discoveredAt":1796188867574,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/aristokrat-04-1536x1024.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/aristokrat-04.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1796188890171},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Mapelo-Tequila-Balance-by-Hi-Estudio-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Mapelo-Tequila-Balance-by-Hi-Estudio-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1796114444745},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Warner-Music-Africa-Offices-by-Tetris-Design-Build-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Warner-Music-Africa-Offices-by-Tetris-Design-Build-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1796114444745},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/Aesop-store-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/Aesop-store-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1796035097113},

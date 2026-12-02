@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"designassembly.org.nz","fetchedAt":1796114460520,"discoveredAt":1796114436786,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"designassembly.org.nz","fetchedAt":1796188905638,"discoveredAt":1796188878760,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/image-2.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/image-2.png","page":"https://designassembly.org.nz/","title":null,"firstSeen":1796188905638},
   {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/FOCUS-2026-Yoobee-Colleges1-720x720.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/FOCUS-2026-Yoobee-Colleges1.png","page":"https://designassembly.org.nz/","title":null,"firstSeen":1795730913458},
   {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/FOCUS-2026-Yoobee-1024x1024.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/FOCUS-2026-Yoobee.png","page":"https://designassembly.org.nz/","title":null,"firstSeen":1795656711891},
   {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/FOCUS-2026-Yoobee-Colleges-1024x527.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/11/FOCUS-2026-Yoobee-Colleges.png","page":"https://designassembly.org.nz/","title":null,"firstSeen":1795656711891},

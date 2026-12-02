@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"kimmelstudio.com","fetchedAt":1796114308507,"discoveredAt":1796034976918,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"kimmelstudio.com","fetchedAt":1796188755266,"discoveredAt":1796188754173,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

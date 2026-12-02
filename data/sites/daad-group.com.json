@@ -1,5 +1,5 @@
 {
- "meta": {"fetchedAt":1796114306473,"ok":false,"error":"HTTP 429","domain":"daad-group.com","issue":"blocked","movedTo":null},
+ "meta": {"fetchedAt":1796188753564,"ok":false,"error":"HTTP 404","domain":"daad-group.com","issue":"moved","movedTo":null},
  "visited": {},
  "pending": [
 
