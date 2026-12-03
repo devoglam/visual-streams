@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"we-heart.com","fetchedAt":1796265357081,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"we-heart.com","fetchedAt":1796338376317,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.we-heart.com/upload-images/movebonmadrid1366.jpg","full":"https://www.we-heart.com/upload-images/movebonmadrid1366.jpg","page":"https://www.we-heart.com/2026/12/03/movebon-madrid-salamanca-boutique-training-studio-jotajota/","title":"Movebon, Madrid","firstSeen":1796284539000},
   {"src":"https://www.we-heart.com/upload-images/grangerhotelsandiego1366.jpg","full":"https://www.we-heart.com/upload-images/grangerhotelsandiego1366.jpg","page":"https://www.we-heart.com/2026/12/02/the-granger-hotel-san-diego-gaslamp-quarter-design/","title":"The Granger Hotel, San Diego","firstSeen":1796198137000},
   {"src":"https://www.we-heart.com/upload-images/warmbathroomwinter1366.jpg","full":"https://www.we-heart.com/upload-images/warmbathroomwinter1366.jpg","page":"https://www.we-heart.com/2026/12/01/how-bring-warmth-character-into-bathroom-this-winter/","title":"Bringing Warmth Into Your Bathroom This Winter","firstSeen":1796120740000},
   {"src":"https://www.we-heart.com/upload-images/badmaashvenice1366.jpg","full":"https://www.we-heart.com/upload-images/badmaashvenice1366.jpg","page":"https://www.we-heart.com/2026/12/01/badmaash-venice-los-angeles-abbot-kinney-indian/","title":"BADMAASH, Venice","firstSeen":1796111735000},

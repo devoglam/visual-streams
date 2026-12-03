@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"tarabernerd.com","fetchedAt":1796265354975,"discoveredAt":1796265354314,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"tarabernerd.com","fetchedAt":1796338374760,"discoveredAt":1796338374182,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://static.wixstatic.com/media/8628dc_b8902d6470c74ca4a10e0746c1575f6b~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_b8902d6470c74ca4a10e0746c1575f6b~mv2.png","page":"https://www.tarabernerd.com/post/the-art-of-gifting","title":"The Art of Gifting","firstSeen":1796296564000},
   {"src":"https://static.wixstatic.com/media/8628dc_c7f4f33a3c75453ba47c00f1331fd34e%7Emv2.png/v1/fit/w_2500,h_1330,al_c/8628dc_c7f4f33a3c75453ba47c00f1331fd34e%7Emv2.png","full":"https://static.wixstatic.com/media/8628dc_c7f4f33a3c75453ba47c00f1331fd34e%7Emv2.png","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
   {"src":"https://static.wixstatic.com/media/8628dc_9cb849a7301041dab437629b94c2aab6~mv2.png","full":"https://static.wixstatic.com/media/8628dc_9cb849a7301041dab437629b94c2aab6~mv2.png","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
   {"src":"https://static.wixstatic.com/media/8c0eba_38b9eacd44a24ad695f37c704e01d0d4~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_auto/MAR-08062024-(19)%20copy.jpg","full":"https://static.wixstatic.com/media/8c0eba_38b9eacd44a24ad695f37c704e01d0d4~mv2.jpg","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
@@ -28,6 +29,7 @@
   {"src":"https://static.wixstatic.com/media/8628dc_600317416d2e42d0896520e1e6e445bb~mv2.png","full":"https://static.wixstatic.com/media/8628dc_600317416d2e42d0896520e1e6e445bb~mv2.png","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
   {"src":"https://static.wixstatic.com/media/8628dc_e6b9b3a6fb4f4edcbcee12546502b819~mv2.png","full":"https://static.wixstatic.com/media/8628dc_e6b9b3a6fb4f4edcbcee12546502b819~mv2.png","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
   {"src":"https://static.wixstatic.com/media/8628dc_dab3e64b9e4841a0a4ee242609815896~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_dab3e64b9e4841a0a4ee242609815896~mv2.jpg","page":"https://www.tarabernerd.com/post/in-conversation-with-project-gm-s","title":"In Conversation With: Mali Carow, General Manager at Four Seasons Hotel & Residences Fort Lauderdale","firstSeen":1791809895000},
+  {"src":"https://static.wixstatic.com/media/8628dc_1009c2939c1141acb6c2c88df2f14af2~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_1009c2939c1141acb6c2c88df2f14af2~mv2.jpg","page":"https://www.tarabernerd.com/post/the-september-issue","title":"The September Issue","firstSeen":1789471765000},
   {"src":"https://static.wixstatic.com/media/8628dc_4149bb8e076b4538af32cc98263e91ab~mv2.jpg/v1/fit/w_1000,h_922,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_4149bb8e076b4538af32cc98263e91ab~mv2.jpg","page":"https://www.tarabernerd.com/post/the-september-issue","title":"The September Issue","firstSeen":1789471765000},
   {"src":"https://static.wixstatic.com/media/8628dc_87dffd3a5fe448d1a12b940be7d2d4eb~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_87dffd3a5fe448d1a12b940be7d2d4eb~mv2.png","page":"https://www.tarabernerd.com/post/travel-by-design-with-tara-bernerd","title":"Forte dei Marmi","firstSeen":1781780061000}
  ]
