@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"hafstudio.is","fetchedAt":1796338379916,"discoveredAt":1796338371922,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":17,"visited":17,"remaining":0}},
+ "meta": {"domain":"hafstudio.is","fetchedAt":1796412026180,"discoveredAt":1796338371922,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":17,"visited":17,"remaining":0}},
  "visited": {"https://www.hafstudio.is/bakad":1796338371922,"https://www.hafstudio.is/hognuhus":1796338371922,"https://www.hafstudio.is/office-space":1796338371922,"https://www.hafstudio.is/city-hub":1796338371922,"https://www.hafstudio.is/baka-baka":1796338371922,"https://www.hafstudio.is/l25":1796338371922,"https://www.hafstudio.is/vera-grska":1796338371922,"https://www.hafstudio.is/auto":1796338371922,"https://www.hafstudio.is/borg29":1796338371922,"https://www.hafstudio.is/rr-hotel":1796338371922,"https://www.hafstudio.is/hurra-reykjavk":1796338371922,"https://www.hafstudio.is/kvikahofda":1796338371922,"https://www.hafstudio.is/yuzu":1796338371922,"https://www.hafstudio.is/hafstore":1796338371922,"https://www.hafstudio.is/111apartment":1796338371922,"https://www.hafstudio.is/mat-bar":1796338371922,"https://www.hafstudio.is/loksins":1796338371922},
  "pending": [
 

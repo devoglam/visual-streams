@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"ringo-studio.com","fetchedAt":1796338376308,"discoveredAt":1796338374846,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"ringo-studio.com","fetchedAt":1796412017112,"discoveredAt":1796412015989,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://ringo-studio.com/wp-content/uploads/2026/11/Soto-Method_Highland-Park_Dallas_Designed-by-Ringo-Studio_07.jpg","full":"https://ringo-studio.com/wp-content/uploads/2026/11/Soto-Method_Highland-Park_Dallas_Designed-by-Ringo-Studio_07.jpg","page":"https://ringo-studio.com/","title":null,"firstSeen":1796412017112},
+  {"src":"https://ringo-studio.com/wp-content/uploads/2026/11/Soto-Method_Highland-Park_Dallas_Designed-by-Ringo-Studio_12.jpg","full":"https://ringo-studio.com/wp-content/uploads/2026/11/Soto-Method_Highland-Park_Dallas_Designed-by-Ringo-Studio_12.jpg","page":"https://ringo-studio.com/","title":null,"firstSeen":1796412017112},
   {"src":"https://ringo-studio.com/wp-content/uploads/2026/01/Chillhouse-Flagship_Ringo-Studio_Photo-by-Anna-Morgowicz_04.jpg","full":"https://ringo-studio.com/wp-content/uploads/2026/01/Chillhouse-Flagship_Ringo-Studio_Photo-by-Anna-Morgowicz_04.jpg","page":"https://ringo-studio.com/","title":null,"firstSeen":1794581948952},
   {"src":"https://ringo-studio.com/wp-content/uploads/2026/01/Chillhouse-Flagship_Ringo-Studio_Photo-by-Anna-Morgowicz_09-scaled.jpg","full":"https://ringo-studio.com/wp-content/uploads/2026/01/Chillhouse-Flagship_Ringo-Studio_Photo-by-Anna-Morgowicz_09-scaled.jpg","page":"https://ringo-studio.com/","title":null,"firstSeen":1794581948952},
   {"src":"https://ringo-studio.com/wp-content/uploads/2025/02/Steve-Madden-Flagship-x-Ringo-Studio_Photo-by-AnnaMorgowicz_05-scaled.jpg","full":"https://ringo-studio.com/wp-content/uploads/2025/02/Steve-Madden-Flagship-x-Ringo-Studio_Photo-by-AnnaMorgowicz_05-scaled.jpg","page":"https://ringo-studio.com/","title":null,"firstSeen":1794581948952},

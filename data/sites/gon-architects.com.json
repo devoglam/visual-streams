@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"gon-architects.com","fetchedAt":1796338460941,"discoveredAt":1796338445138,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"gon-architects.com","fetchedAt":1796412129440,"discoveredAt":1796412113620,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://gon-architects.com/wp-content/uploads/2025/09/250428-Gon-Palma-087-1152x1536.jpg","full":"https://gon-architects.com/wp-content/uploads/2025/09/250428-Gon-Palma-087.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1796412129440},
   {"src":"https://gon-architects.com/wp-content/uploads/2020/02/Piso_Julia_foto_Luis_Diaz_Diaz_12-2.jpg","full":"https://gon-architects.com/wp-content/uploads/2020/02/Piso_Julia_foto_Luis_Diaz_Diaz_12-2.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1796338460941},
   {"src":"https://gon-architects.com/wp-content/uploads/2018/11/180524-Biennale-Spain-BECOMING-030-1024x443.jpg","full":"https://gon-architects.com/wp-content/uploads/2018/11/180524-Biennale-Spain-BECOMING-030.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1796265443666},
   {"src":"https://gon-architects.com/wp-content/uploads/2020/01/proximities_exposicion_gon_architects-1024x712.png","full":"https://gon-architects.com/wp-content/uploads/2020/01/proximities_exposicion_gon_architects.png","page":"https://gon-architects.com/","title":null,"firstSeen":1796114392328},
