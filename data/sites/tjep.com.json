@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"tjep.com","fetchedAt":1796412038734,"discoveredAt":1796338386695,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"tjep.com","fetchedAt":1796486286214,"discoveredAt":1796486284401,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/1796481966052-TZIFS1UG9TXQ8JA859RC/image-asset.jpeg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/1796481966052-TZIFS1UG9TXQ8JA859RC/image-asset.jpeg?format=2500w","page":"https://www.tjep.com/","title":null,"firstSeen":1796486286214},
+  {"src":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/eb433d9c-fd84-4b05-a51c-8f630e354bc8/droog-wide-lamp-left.png?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/eb433d9c-fd84-4b05-a51c-8f630e354bc8/droog-wide-lamp-left.png?format=2500w","page":"https://www.tjep.com/","title":null,"firstSeen":1796486286214},
   {"src":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/1796324058524-6BOIXKR7LHUGRVOPYCND/image-asset.jpeg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/1796324058524-6BOIXKR7LHUGRVOPYCND/image-asset.jpeg?format=2500w","page":"https://www.tjep.com/","title":"That is the feed I want us all to look up from. Each Valet scrolls an endless stream of faces. None of them are real. We made them that way:","firstSeen":1796338387601},
   {"src":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/8ad2e929-b9a9-4aab-9d32-b84dc320aaa9/BlingBling-web.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/8ad2e929-b9a9-4aab-9d32-b84dc320aaa9/BlingBling-web.jpg?format=2500w","page":"https://www.tjep.com/","title":null,"firstSeen":1796338387601},
   {"src":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/d83358cc-9ee9-4db9-9513-a9bdc486929d/Tjep-Recession_Chair-Oxidised-hi.png?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/68a207b155d91060fcf7096f/d83358cc-9ee9-4db9-9513-a9bdc486929d/Tjep-Recession_Chair-Oxidised-hi.png?format=2500w","page":"https://www.tjep.com/","title":"Recession Chair Oxidized by Frank Tjepkema / Tjep. studio: a green-patinated bronze chair with one corner receded into a gold-polished skele","firstSeen":1796265368531},

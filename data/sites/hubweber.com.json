@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"hubweber.com","fetchedAt":1796412027543,"discoveredAt":1796338380436,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"hubweber.com","fetchedAt":1796486274281,"discoveredAt":1796338380436,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

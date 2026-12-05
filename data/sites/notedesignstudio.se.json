@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"notedesignstudio.se","fetchedAt":1796412037163,"discoveredAt":1796338386042,"furniture":[],"ok":false,"error":"ETIMEDOUT","issue":"unreachable","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"notedesignstudio.se","fetchedAt":1796486286719,"discoveredAt":1796486283213,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
