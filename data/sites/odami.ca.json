@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"odami.ca","fetchedAt":1796486279403,"discoveredAt":1796338382367,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"odami.ca","fetchedAt":1796562786376,"discoveredAt":1796562785868,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

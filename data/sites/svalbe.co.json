@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"svalbe.co","fetchedAt":1796486264519,"discoveredAt":1796188750800,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"svalbe.co","fetchedAt":1796562781364,"discoveredAt":1796188750800,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

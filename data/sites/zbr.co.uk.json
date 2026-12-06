@@ -1,5 +1,5 @@
 {
- "meta": {"fetchedAt":1796486252521,"ok":false,"error":"ERR_SSL_TLSV1_UNRECOGNIZED_NAME","domain":"zbr.co.uk","issue":"unreachable","movedTo":null},
+ "meta": {"fetchedAt":1796562772896,"ok":false,"error":"ERR_SSL_TLSV1_UNRECOGNIZED_NAME","domain":"zbr.co.uk","issue":"unreachable","movedTo":null},
  "visited": {},
  "pending": [
 
