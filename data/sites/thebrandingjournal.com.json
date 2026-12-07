@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"thebrandingjournal.com","fetchedAt":1796562834276,"discoveredAt":1796562828704,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"thebrandingjournal.com","fetchedAt":1796639590185,"discoveredAt":1796639584533,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://cdn.thebrandingjournal.com/wp-content/uploads/2022/08/personal-branding.jpg","full":"https://cdn.thebrandingjournal.com/wp-content/uploads/2022/08/personal-branding.jpg","page":"https://www.thebrandingjournal.com/","title":null,"firstSeen":1796639590185},
   {"src":"https://cdn.thebrandingjournal.com/wp-content/uploads/2016/02/adams-restaurant-the-branding-journal-09-380x280.jpg","full":"https://cdn.thebrandingjournal.com/wp-content/uploads/2016/02/adams-restaurant-the-branding-journal-09.jpg","page":"https://www.thebrandingjournal.com/","title":null,"firstSeen":1796486331750},
   {"src":"https://cdn.thebrandingjournal.com/wp-content/uploads/2025/06/Greek-Branding-1-760x560.png","full":"https://cdn.thebrandingjournal.com/wp-content/uploads/2025/06/Greek-Branding-1.png","page":"https://www.thebrandingjournal.com/","title":"greek branding","firstSeen":1796265401315},
   {"src":"https://cdn.thebrandingjournal.com/wp-content/uploads/2018/02/Ethical-Branding.jpg","full":"https://cdn.thebrandingjournal.com/wp-content/uploads/2018/02/Ethical-Branding.jpg","page":"https://www.thebrandingjournal.com/","title":"Ethical Branding","firstSeen":1796114356725},
