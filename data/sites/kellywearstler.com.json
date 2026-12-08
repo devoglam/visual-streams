@@ -1,12 +1,13 @@
 {
- "meta": {"domain":"kellywearstler.com","fetchedAt":1796639529132,"discoveredAt":1796639527632,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"kellywearstler.com","fetchedAt":1796715262236,"discoveredAt":1796715260340,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
-  {"src":"https://www.kellywearstler.com/cdn/shop/files/preview_images/1e38492b4bf84176bbbeeade01fba441.thumbnail.0000000000.jpg?v=1796426651&w=1000","full":"https://www.kellywearstler.com/cdn/shop/files/preview_images/1e38492b4bf84176bbbeeade01fba441.thumbnail.0000000000.jpg?v=1796426651","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1796486256436},
+  {"src":"https://www.kellywearstler.com/cdn/shop/files/preview_images/21b37af2e01b492aa53b32ad32cc01da.thumbnail.0000000000.jpg?v=1796682835&w=1000","full":"https://www.kellywearstler.com/cdn/shop/files/preview_images/21b37af2e01b492aa53b32ad32cc01da.thumbnail.0000000000.jpg?v=1796682835","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1796715262236},
   {"src":"https://www.kellywearstler.com/cdn/shop/files/preview_images/21dff4694fb1439b9c9b2e8a2a8b9b5c.thumbnail.0000000000.jpg?v=1796340169&w=1000","full":"https://www.kellywearstler.com/cdn/shop/files/preview_images/21dff4694fb1439b9c9b2e8a2a8b9b5c.thumbnail.0000000000.jpg?v=1796340169","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1796486256436},
+  {"src":"https://www.kellywearstler.com/cdn/shop/files/preview_images/1e38492b4bf84176bbbeeade01fba441.thumbnail.0000000000.jpg?v=1796426651&w=1000","full":"https://www.kellywearstler.com/cdn/shop/files/preview_images/1e38492b4bf84176bbbeeade01fba441.thumbnail.0000000000.jpg?v=1796426651","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1796486256436},
   {"src":"https://www.kellywearstler.com/cdn/shop/files/preview_images/6ab2f477c1ef4321bf770ddc9f6535ac.thumbnail.0000000000.jpg?v=1795118757&w=1000","full":"https://www.kellywearstler.com/cdn/shop/files/preview_images/6ab2f477c1ef4321bf770ddc9f6535ac.thumbnail.0000000000.jpg?v=1795118757","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1795125573104},
   {"src":"https://www.kellywearstler.com/cdn/shop/files/preview_images/f879d69d5c5343e7b3465d37fa860e9d.thumbnail.0000000000.jpg?v=1795118681&w=1000","full":"https://www.kellywearstler.com/cdn/shop/files/preview_images/f879d69d5c5343e7b3465d37fa860e9d.thumbnail.0000000000.jpg?v=1795118681","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1795125573104},
   {"src":"http://www.kellywearstler.com/cdn/shop/files/3.9lapogee.jpg?v=1787691966&w=1000","full":"http://www.kellywearstler.com/cdn/shop/files/3.9lapogee.jpg?v=1787691966","page":"https://www.kellywearstler.com/","title":null,"firstSeen":1794507186628},

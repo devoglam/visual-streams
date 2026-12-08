@@ -1,10 +1,13 @@
 {
- "meta": {"domain":"we-heart.com","fetchedAt":1796639529135,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"we-heart.com","fetchedAt":1796715261162,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.we-heart.com/upload-images/oldenapleshotel1366.jpg","full":"https://www.we-heart.com/upload-images/oldenapleshotel1366.jpg","page":"https://www.we-heart.com/2026/12/08/olde-naples-hotel-naples-florida-design-hart-howerton/","title":"Olde Naples Hotel, Naples FL","firstSeen":1796712288000},
+  {"src":"https://www.we-heart.com/upload-images/tampamedicalcannabis1366.jpg","full":"https://www.we-heart.com/upload-images/tampamedicalcannabis1366.jpg","page":"https://www.we-heart.com/2026/12/07/tampa-medical-landscape-florida-cbd/","title":"How Tampa's Medical Cannabis Landscape Took Shape","firstSeen":1796643233000},
+  {"src":"https://www.we-heart.com/upload-images/dailytribotic1366.jpg","full":"https://www.we-heart.com/upload-images/dailytribotic1366.jpg","page":"https://www.we-heart.com/2026/12/07/what-daily-tribiotic-does-standard-probiotic-cannot/","title":"What a Daily Tribiotic Does That a Standard Probiotic Cannot","firstSeen":1796642791000},
   {"src":"https://www.we-heart.com/upload-images/perenngrocerynashville1366.jpg","full":"https://www.we-heart.com/upload-images/perenngrocerynashville1366.jpg","page":"https://www.we-heart.com/2026/12/07/perenn-grocery-nashville-wedgewood-houston-food-market-cafe/","title":"Perenn Grocery, Nashville","firstSeen":1796630142000},
   {"src":"https://www.we-heart.com/upload-images/movebonmadrid1366.jpg","full":"https://www.we-heart.com/upload-images/movebonmadrid1366.jpg","page":"https://www.we-heart.com/2026/12/03/movebon-madrid-salamanca-boutique-training-studio-jotajota/","title":"Movebon, Madrid","firstSeen":1796284539000},
   {"src":"https://www.we-heart.com/upload-images/grangerhotelsandiego1366.jpg","full":"https://www.we-heart.com/upload-images/grangerhotelsandiego1366.jpg","page":"https://www.we-heart.com/2026/12/02/the-granger-hotel-san-diego-gaslamp-quarter-design/","title":"The Granger Hotel, San Diego","firstSeen":1796198137000},

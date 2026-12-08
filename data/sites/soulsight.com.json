@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"soulsight.com","fetchedAt":1796639534500,"discoveredAt":1796562779953,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"soulsight.com","fetchedAt":1796715270483,"discoveredAt":1796562779953,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
