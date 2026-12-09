@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"almproject.com","fetchedAt":1796715254788,"discoveredAt":1796715253798,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"almproject.com","fetchedAt":1796791426147,"discoveredAt":1796715253798,"furniture":[],"ok":false,"error":"UND_ERR_SOCKET","issue":"unreachable","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

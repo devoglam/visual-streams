@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"cut-architectures.com","fetchedAt":1796715285122,"discoveredAt":1796562787146,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"cut-architectures.com","fetchedAt":1796791447122,"discoveredAt":1796791445375,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
