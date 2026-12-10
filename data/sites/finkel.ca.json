@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"finkel.ca","fetchedAt":1796867637414,"discoveredAt":1796412011053,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":6,"visited":6,"remaining":0}},
+ "meta": {"domain":"finkel.ca","fetchedAt":1796941621720,"discoveredAt":1796941620981,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":6,"visited":6,"remaining":0}},
  "visited": {"http://finkel.ca/archivecounter-1":1796412011053,"http://finkel.ca/mint-green-group-nike-show-room-golf":1796412011053,"http://finkel.ca/off-the-hook-plateau":1796412011053,"http://finkel.ca/atelier-new-regime-puma":1796412011053,"http://finkel.ca/mehrathon":1796412011053,"http://finkel.ca/philco-showroom":1796412011053},
  "pending": [
 

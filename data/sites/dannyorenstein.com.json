@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"dannyorenstein.com","fetchedAt":1796867639330,"discoveredAt":1796486254145,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":11,"visited":11,"remaining":0}},
+ "meta": {"domain":"dannyorenstein.com","fetchedAt":1796941623200,"discoveredAt":1796941622228,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":11,"visited":11,"remaining":0}},
  "visited": {"https://www.dannyorenstein.com/khaite":1796486254145,"http://www.dannyorenstein.com/aesop":1796486254145,"http://www.dannyorenstein.com/katespade":1796486254145,"https://www.dannyorenstein.com/casper":1796486254145,"http://www.dannyorenstein.com/ephemeral":1796486254145,"http://www.dannyorenstein.com/samsung":1796486254145,"http://www.dannyorenstein.com/parker-ace":1796486254145,"http://www.dannyorenstein.com/healthquarters":1796486254145,"http://www.dannyorenstein.com/dosist":1796486254145,"http://www.dannyorenstein.com/primary":1796486254145,"http://www.dannyorenstein.com/misc":1796486254145},
  "pending": [
 
