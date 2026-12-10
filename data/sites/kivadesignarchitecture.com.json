@@ -1,5 +1,5 @@
 {
- "meta": {"fetchedAt":1796791426163,"ok":false,"error":"ERR_TLS_CERT_ALTNAME_INVALID","domain":"kivadesignarchitecture.com","issue":"unreachable","movedTo":null},
+ "meta": {"fetchedAt":1796867627290,"ok":false,"error":"ERR_TLS_CERT_ALTNAME_INVALID","domain":"kivadesignarchitecture.com","issue":"unreachable","movedTo":null},
  "visited": {},
  "pending": [
 

@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"tarabernerd.com","fetchedAt":1796791445360,"discoveredAt":1796791442861,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"tarabernerd.com","fetchedAt":1796867651266,"discoveredAt":1796867648382,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://static.wixstatic.com/media/8628dc_d7c5543e92dc40f69465f4a948851664~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_d7c5543e92dc40f69465f4a948851664~mv2.png","page":"https://www.tarabernerd.com/post/tb-p-newsletter-christmas-edition","title":"TB&P Newsletter - Christmas Edition","firstSeen":1796831401000},
   {"src":"https://static.wixstatic.com/media/8628dc_b8902d6470c74ca4a10e0746c1575f6b~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png","full":"https://static.wixstatic.com/media/8628dc_b8902d6470c74ca4a10e0746c1575f6b~mv2.png","page":"https://www.tarabernerd.com/post/the-art-of-gifting","title":"The Art of Gifting","firstSeen":1796296564000},
   {"src":"https://static.wixstatic.com/media/8628dc_c7f4f33a3c75453ba47c00f1331fd34e%7Emv2.png/v1/fit/w_2500,h_1330,al_c/8628dc_c7f4f33a3c75453ba47c00f1331fd34e%7Emv2.png","full":"https://static.wixstatic.com/media/8628dc_c7f4f33a3c75453ba47c00f1331fd34e%7Emv2.png","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
   {"src":"https://static.wixstatic.com/media/8628dc_9cb849a7301041dab437629b94c2aab6~mv2.png","full":"https://static.wixstatic.com/media/8628dc_9cb849a7301041dab437629b94c2aab6~mv2.png","page":"https://www.tarabernerd.com/","title":null,"firstSeen":1794507201933},
