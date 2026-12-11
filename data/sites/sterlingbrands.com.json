@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"sterlingbrands.com","fetchedAt":1796941620824,"discoveredAt":1796188743905,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"sterlingbrands.com","fetchedAt":1797017943296,"discoveredAt":1797017942151,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://images.squarespace-cdn.com/content/v1/5e5ec05eac5e817b68786299/1796827538168-J2CPE7OGJU23NQ72N5J7/Unknown.png?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5e5ec05eac5e817b68786299/1796827538168-J2CPE7OGJU23NQ72N5J7/Unknown.png?format=2500w","page":"https://www.sterlingbrands.com/","title":"AI is Making Shopping Easier; It’s Up to Brands to Keep It Interesting","firstSeen":1797017943296},
   {"src":"http://static1.squarespace.com/static/5e5ec05eac5e817b68786299/t/5ec53ba1cfdea404d0d90962/1617827381544/header.jpg?format=1000w","full":"http://static1.squarespace.com/static/5e5ec05eac5e817b68786299/t/5ec53ba1cfdea404d0d90962/1617827381544/header.jpg?format=2500w","page":"https://www.sterlingbrands.com/","title":null,"firstSeen":1794507241315},
   {"src":"https://images.squarespace-cdn.com/content/v1/5e5ec05eac5e817b68786299/1587437433633-X61F959H22W9Q8IZ7SU6/green_S_v6.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5e5ec05eac5e817b68786299/1587437433633-X61F959H22W9Q8IZ7SU6/green_S_v6.jpg?format=2500w","page":"https://www.sterlingbrands.com/","title":"green_S_v6.jpg","firstSeen":1794507241315},
   {"src":"https://images.squarespace-cdn.com/content/v1/5e5ec05eac5e817b68786299/76b79091-042c-47d4-b470-f6eab49035b4/QuestCS_Header.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/5e5ec05eac5e817b68786299/76b79091-042c-47d4-b470-f6eab49035b4/QuestCS_Header.jpg?format=2500w","page":"https://www.sterlingbrands.com/","title":"QuestCS_Header.jpg","firstSeen":1794507241315},

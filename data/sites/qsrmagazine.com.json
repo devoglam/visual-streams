@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"qsrmagazine.com","fetchedAt":1796941615544,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"qsrmagazine.com","fetchedAt":1797017936135,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2023/07/Zhong-1.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2023/07/Zhong-1.jpg","page":"https://www.qsrmagazine.com/story/5-pieces-of-wisdom-on-digital-ordering-and-ai-from-deliverect-ceo-zhong-xu/","title":"5 Pieces of Wisdom on Digital Ordering and AI from Deliverect CEO Zhong Xu","firstSeen":1797000500000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/tomhoudekjackinthebox.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/tomhoudekjackinthebox.jpg","page":"https://www.qsrmagazine.com/news/jack-in-the-box-names-tom-houdek-cfo/","title":"Jack in the Box Names Tom Houdek CFO","firstSeen":1796994371000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/jackintheboxrestaurant-1.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/jackintheboxrestaurant-1.jpg","page":"https://www.qsrmagazine.com/story/jack-in-the-box-warns-of-additional-closures-as-turnaround-continues/","title":"Jack in the Box Warns of Additional Closures as Turnaround Continues","firstSeen":1796933129000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/restauranttable.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/restauranttable.jpg","page":"https://www.qsrmagazine.com/story/your-restaurants-slow-season-doesnt-have-to-be-inevitable/","title":"Your Restaurant’s Slow Season Doesn’t Have to Be Inevitable","firstSeen":1796933099000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/tacobellbirria.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/tacobellbirria.jpg","page":"https://www.qsrmagazine.com/news/taco-bell-launches-birria-dipping-quesadilla-and-brings-back-shredded-beef-nacho-fries/","title":"Taco Bell Launches Birria Dipping Quesadilla and Brings Back Shredded Beef Nacho Fries","firstSeen":1796930427000},

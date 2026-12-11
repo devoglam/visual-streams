@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"montalbaarchitects.com","fetchedAt":1796941694868,"discoveredAt":1796941687269,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":5,"visited":5,"remaining":0}},
+ "meta": {"domain":"montalbaarchitects.com","fetchedAt":1797018045820,"discoveredAt":1796941687269,"furniture":[],"ok":false,"error":"HTTP 500","issue":"unreachable","movedTo":null,"projects":{"found":5,"visited":5,"remaining":0}},
  "visited": {"http://www.montalbaarchitects.com/news":1794582407454,"https://montalbaarchitects.com/project":1794585897265,"http://montalbaarchitects.com/news":1794585897265,"http://www.montalbaarchitects.com/project":1794585897265,"http://montalbaarchitects.com/project":1794585897265},
  "pending": [
 
