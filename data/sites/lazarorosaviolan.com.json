@@ -1,0 +1,12 @@
+{
+ "meta": {"domain":"lazarorosaviolan.com","fetchedAt":1797005587204,"discoveredAt":1797005585779,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "visited": {},
+ "pending": [
+
+ ],
+ "images": [
+  {"src":"http://static1.squarespace.com/static/6988d82cd6203a143d23f5da/t/6a5651987a59af1300c9939c/1784041880964/Recurso+1.png?format=1000w","full":"http://static1.squarespace.com/static/6988d82cd6203a143d23f5da/t/6a5651987a59af1300c9939c/1784041880964/Recurso+1.png?format=2500w","page":"https://www.lazarorosaviolan.com/","title":null,"firstSeen":1797005587204},
+  {"src":"https://images.squarespace-cdn.com/content/v1/6988d82cd6203a143d23f5da/18e91156-b2df-465a-b87e-407bad885559/foto-home.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/6988d82cd6203a143d23f5da/18e91156-b2df-465a-b87e-407bad885559/foto-home.jpg?format=2500w","page":"https://www.lazarorosaviolan.com/","title":null,"firstSeen":1797005587204},
+  {"src":"https://images.squarespace-cdn.com/content/v1/6988d82cd6203a143d23f5da/d7124320-417a-4683-a5be-2f9c4e4f160d/proyecto-home-lrv.jpg?format=1000w","full":"https://images.squarespace-cdn.com/content/v1/6988d82cd6203a143d23f5da/d7124320-417a-4683-a5be-2f9c4e4f160d/proyecto-home-lrv.jpg?format=2500w","page":"https://www.lazarorosaviolan.com/","title":null,"firstSeen":1797005587204}
+ ]
+}
