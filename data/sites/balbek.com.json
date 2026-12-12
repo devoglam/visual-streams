@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"balbek.com","fetchedAt":1797017974545,"discoveredAt":1796867652745,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"balbek.com","fetchedAt":1797092492599,"discoveredAt":1796867652745,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

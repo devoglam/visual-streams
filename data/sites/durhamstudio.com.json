@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"durhamstudio.com","fetchedAt":1797017946214,"discoveredAt":1797017945248,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"durhamstudio.com","fetchedAt":1797092470965,"discoveredAt":1797017945248,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
