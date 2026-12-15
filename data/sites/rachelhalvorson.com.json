@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"rachelhalvorson.com","fetchedAt":1797209699358,"discoveredAt":1797092467234,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"rachelhalvorson.com","fetchedAt":1797348337665,"discoveredAt":1797348336916,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

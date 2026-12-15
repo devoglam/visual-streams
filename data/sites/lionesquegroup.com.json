@@ -1,5 +1,5 @@
 {
- "meta": {"fetchedAt":1797209712554,"ok":false,"error":"CERT_HAS_EXPIRED","domain":"lionesquegroup.com","issue":"unreachable","movedTo":null},
+ "meta": {"fetchedAt":1797348352946,"ok":false,"error":"CERT_HAS_EXPIRED","domain":"lionesquegroup.com","issue":"unreachable","movedTo":null},
  "visited": {},
  "pending": [
 

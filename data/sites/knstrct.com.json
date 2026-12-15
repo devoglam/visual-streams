@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"knstrct.com","fetchedAt":1797209713090,"discoveredAt":1797209711426,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"knstrct.com","fetchedAt":1797348354772,"discoveredAt":1797209711426,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

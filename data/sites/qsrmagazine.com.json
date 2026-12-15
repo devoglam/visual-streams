@@ -1,10 +1,14 @@
 {
- "meta": {"domain":"qsrmagazine.com","fetchedAt":1797209689529,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"qsrmagazine.com","fetchedAt":1797348330392,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/11/sweetgreenrestaurant.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/11/sweetgreenrestaurant.jpg","page":"https://www.qsrmagazine.com/news/sweetgreen-customers-can-now-order-through-muse/","title":"Sweetgreen Customers Can Now Order Through Muse","firstSeen":1797346173000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/scooterscoffeevacation.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/scooterscoffeevacation.jpg","page":"https://www.qsrmagazine.com/food/beverage/scooters-coffee-launches-holiday-sweepstakes-with-6000-travel-prize/","title":"Scooter’s Coffee Launches Holiday Sweepstakes with $6,000 Travel Prize","firstSeen":1797337442000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/11/chipotlefood.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/11/chipotlefood.jpg","page":"https://www.qsrmagazine.com/story/chipotle-removes-nonstick-grill-surfaces-after-online-backlash/","title":"Chipotle Removes Nonstick Grill Surfaces After Online Backlash","firstSeen":1797290052000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/ChipotleAI.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/ChipotleAI.jpg","page":"https://www.qsrmagazine.com/news/chipotle-unveils-ai-powered-cook-to-needs-tool-names-vp-of-ai/","title":"Chipotle Unveils AI-Powered ‘Cook to Needs' Tool, Names VP of AI","firstSeen":1797253398000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2023/07/Zhong-1.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2023/07/Zhong-1.jpg","page":"https://www.qsrmagazine.com/story/5-pieces-of-wisdom-on-digital-ordering-and-ai-from-deliverect-ceo-zhong-xu/","title":"5 Pieces of Wisdom on Digital Ordering and AI from Deliverect CEO Zhong Xu","firstSeen":1797000500000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/tomhoudekjackinthebox.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/tomhoudekjackinthebox.jpg","page":"https://www.qsrmagazine.com/news/jack-in-the-box-names-tom-houdek-cfo/","title":"Jack in the Box Names Tom Houdek CFO","firstSeen":1796994371000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/jackintheboxrestaurant-1.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/jackintheboxrestaurant-1.jpg","page":"https://www.qsrmagazine.com/story/jack-in-the-box-warns-of-additional-closures-as-turnaround-continues/","title":"Jack in the Box Warns of Additional Closures as Turnaround Continues","firstSeen":1796933129000},
