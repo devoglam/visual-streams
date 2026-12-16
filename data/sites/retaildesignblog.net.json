@@ -1,10 +1,15 @@
 {
- "meta": {"domain":"retaildesignblog.net","fetchedAt":1797348458723,"discoveredAt":1797348443505,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"retaildesignblog.net","fetchedAt":1797449379613,"discoveredAt":1797449365524,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/KAMAKURA-by-Maniha-Tahir-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/KAMAKURA-by-Maniha-Tahir-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797449379613},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Kesher-Holdings-Office-by-Shirli-Zamir-Design-Studio-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Kesher-Holdings-Office-by-Shirli-Zamir-Design-Studio-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797449379613},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Cole-Buxton-store-by-two-fold-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Cole-Buxton-store-by-two-fold-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797449379613},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Reef-Shore-Bookstore-Cafe-by-the-Sea-by-BLUE-Architecture-Studio-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Reef-Shore-Bookstore-Cafe-by-the-Sea-by-BLUE-Architecture-Studio-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797449379613},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/01-sephora-makeup-by-mario-pop-up-shop-bishops-square-spitalfields-1536x1024.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/01-sephora-makeup-by-mario-pop-up-shop-bishops-square-spitalfields.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797449379613},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/KOKORO-by-Chavi-Kumari-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/KOKORO-by-Chavi-Kumari-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797348458723},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Sharp-UK-Offices-by-Design-Tonic-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Sharp-UK-Offices-by-Design-Tonic-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797348458723},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Lotus-Clubhouse-by-MIA-Design-Studio-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Lotus-Clubhouse-by-MIA-Design-Studio-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1797348458723},

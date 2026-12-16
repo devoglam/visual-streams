@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"atelieryokyok.com","fetchedAt":1797348358496,"discoveredAt":1796867651300,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"atelieryokyok.com","fetchedAt":1797449281891,"discoveredAt":1797449280150,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

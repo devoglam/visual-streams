@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"frcll.com","fetchedAt":1797348355557,"discoveredAt":1797209712898,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"frcll.com","fetchedAt":1797449279521,"discoveredAt":1797209712898,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
