@@ -1,0 +1,13 @@
+{
+ "meta": {"domain":"roisinlafferty.com","fetchedAt":1797535135128,"discoveredAt":1797535131879,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "visited": {},
+ "pending": [
+
+ ],
+ "images": [
+  {"src":"https://images.ctfassets.net/s5f6b0wnff1b/14SpAVLjrtjUbOH4nhgbUA/a468068aebcb3c12064aacfd43f9404e/rld.png?w=1000","full":"https://images.ctfassets.net/s5f6b0wnff1b/14SpAVLjrtjUbOH4nhgbUA/a468068aebcb3c12064aacfd43f9404e/rld.png","page":"https://roisinlafferty.com/","title":null,"firstSeen":1797535135128},
+  {"src":"https://images.ctfassets.net/s5f6b0wnff1b/IoHYtO3rUQFE92tV4VEcj/a9fed5662f32358779a4aaf318b58082/image1.png?w=1000","full":"https://images.ctfassets.net/s5f6b0wnff1b/IoHYtO3rUQFE92tV4VEcj/a9fed5662f32358779a4aaf318b58082/image1.png","page":"https://roisinlafferty.com/","title":null,"firstSeen":1797535135128},
+  {"src":"https://images.ctfassets.net/s5f6b0wnff1b/R7634JmQK922PTVRcEd2U/5c4fb9da5929c003625f1f0de8adc81b/image3.png?w=1000","full":"https://images.ctfassets.net/s5f6b0wnff1b/R7634JmQK922PTVRcEd2U/5c4fb9da5929c003625f1f0de8adc81b/image3.png","page":"https://roisinlafferty.com/","title":null,"firstSeen":1797535135128},
+  {"src":"https://images.ctfassets.net/s5f6b0wnff1b/I0O6iaYrwn4OxDORJfjio/25a811c041c2400c30f5b287348227fb/image2.png?w=1000","full":"https://images.ctfassets.net/s5f6b0wnff1b/I0O6iaYrwn4OxDORJfjio/25a811c041c2400c30f5b287348227fb/image2.png","page":"https://roisinlafferty.com/","title":null,"firstSeen":1797535135128}
+ ]
+}
