@@ -5,11 +5,6 @@
    "label": "Restaurant & Hospitality",
    "sites": [
     {
-     "name": "44th Hill",
-     "url": "http://44thhill.com/",
-     "domain": "44thhill.com"
-    },
-    {
      "name": "555 International | Commercial Interior Design & Fabrication Services (Chicago)",
      "url": "https://www.555design.com/",
      "domain": "555design.com"
@@ -266,7 +261,7 @@
     },
     {
      "name": "JonesBaker",
-     "url": "http://jonesbaker.com/wordpress/",
+     "url": "https://jonesbaker.com/",
      "domain": "jonesbaker.com"
     },
     {
@@ -281,8 +276,8 @@
     },
     {
      "name": "Kingston Lafferty Design | Interior Designers Dublin",
-     "url": "https://www.kingstonlaffertydesign.com/",
-     "domain": "kingstonlaffertydesign.com"
+     "url": "https://roisinlafferty.com/",
+     "domain": "roisinlafferty.com"
     },
     {
      "name": "Kley Design • main",
@@ -298,11 +293,6 @@
      "name": "Landini Associates — Home",
      "url": "https://www.landiniassociates.com/",
      "domain": "landiniassociates.com"
-    },
-    {
-     "name": "LigaStudios.com | Cosmopolitan lifestyle, trends, culture, design, industries and individuals",
-     "url": "http://www.ligastudios.com/",
-     "domain": "ligastudios.com"
     },
     {
      "name": "Loopcreative",
@@ -321,7 +311,7 @@
     },
     {
      "name": "Masquespacio – Award winning Creative Consultancy",
-     "url": "http://masquespacio.com/en/",
+     "url": "https://www.masquespacio.com/",
      "domain": "masquespacio.com"
     },
     {
@@ -341,8 +331,8 @@
     },
     {
      "name": "Moon Design and Build",
-     "url": "http://moondesignandbuild.co.uk/portfolio",
-     "domain": "moondesignandbuild.co.uk"
+     "url": "https://designbymoon.co.uk/",
+     "domain": "designbymoon.co.uk"
     },
     {
      "name": "Nihil studio - 360º Design",
@@ -361,8 +351,8 @@
     },
     {
      "name": "Powell Architects",
-     "url": "http://powellarchitects.com/",
-     "domain": "powellarchitects.com"
+     "url": "https://www.powellnashville.com/",
+     "domain": "powellnashville.com"
     },
     {
      "name": "PRISM DESIGN",
@@ -376,8 +366,8 @@
     },
     {
      "name": "R2 Architecture",
-     "url": "http://www.r2architecture.com/",
-     "domain": "r2architecture.com"
+     "url": "https://r2a.studio/",
+     "domain": "r2a.studio"
     },
     {
      "name": "ROHE CREATIVE",
@@ -396,7 +386,7 @@
     },
     {
      "name": "Simon James Design | SJDesign.com",
-     "url": "http://sjdesign.no/en/home",
+     "url": "https://www.sjdesign.no/",
      "domain": "sjdesign.no"
     },
     {
@@ -441,7 +431,7 @@
     },
     {
      "name": "Studio Didea",
-     "url": "http://studiodidea.it/home/",
+     "url": "https://www.studiodidea.it/",
      "domain": "studiodidea.it"
     },
     {
@@ -481,8 +471,8 @@
     },
     {
      "name": "WANG",
-     "url": "http://www.joycewang.com/",
-     "domain": "joycewang.com"
+     "url": "https://joycewangstudio.com/",
+     "domain": "joycewangstudio.com"
     },
     {
      "name": "Wendy Haworth Design Studio",
@@ -501,13 +491,13 @@
     },
     {
      "name": "ZWEI | Hospitality & Retail Interior Design Melbourne",
-     "url": "http://zwei.com.au/",
-     "domain": "zwei.com.au"
+     "url": "https://bayleyward.com/",
+     "domain": "bayleyward.com"
     },
     {
      "name": "UXUS",
-     "url": "http://www.uxus.com/",
-     "domain": "uxus.com"
+     "url": "https://www.futurebrand.com/about/",
+     "domain": "futurebrand.com"
     },
     {
      "name": "Weekends",
@@ -516,8 +506,8 @@
     },
     {
      "name": "YOD | Studio of Commercial Design",
-     "url": "http://yoddesign.com.ua/en/projects/",
-     "domain": "yoddesign.com.ua"
+     "url": "https://www.yod.group/",
+     "domain": "yod.group"
     },
     {
      "name": "Design Hound",
@@ -526,8 +516,8 @@
     },
     {
      "name": "raw creative | Design.Build.Furnish.",
-     "url": "http://www.rawdbf.com/",
-     "domain": "rawdbf.com"
+     "url": "https://www.rawcreativedenver.com/",
+     "domain": "rawcreativedenver.com"
     },
     {
      "name": "designparameters",
@@ -561,8 +551,8 @@
     },
     {
      "name": "Kinnersley Kent Design",
-     "url": "https://www.kkd.co.uk/",
-     "domain": "kkd.co.uk"
+     "url": "https://studiokkd.com/",
+     "domain": "studiokkd.com"
     },
     {
      "name": "BCV Architecture + Interiors",
@@ -571,8 +561,8 @@
     },
     {
      "name": "Chipman Design Architecture",
-     "url": "http://www.chipman-design.com/",
-     "domain": "chipman-design.com"
+     "url": "https://chipman.design/",
+     "domain": "chipman.design"
     },
     {
      "name": "A C M E | Australia Architects",
@@ -586,8 +576,8 @@
     },
     {
      "name": "Sella – Moments with meaning",
-     "url": "https://www.sella-concept.com/",
-     "domain": "sella-concept.com"
+     "url": "https://tatjanavonstein.com/",
+     "domain": "tatjanavonstein.com"
     },
     {
      "name": "PUNCH",
