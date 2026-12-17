@@ -1,10 +1,13 @@
 {
- "meta": {"domain":"bpando.org","fetchedAt":1797449405851,"discoveredAt":1797449395226,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"bpando.org","fetchedAt":1797530323175,"discoveredAt":1797530298786,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://bpando.org/wp-content/uploads/08-Fab-Media-Branding-Guidelines-Bedow-Stockholm-Sweden-BPO-1024x683.jpg","full":"https://bpando.org/wp-content/uploads/08-Fab-Media-Branding-Guidelines-Bedow-Stockholm-Sweden-BPO.jpg","page":"https://bpando.org/","title":"Fab Media by Bedow","firstSeen":1797530323175},
+  {"src":"https://bpando.org/wp-content/uploads/Moriarty-Events-Branding-Folder-Business-Card-Bond-London-BPO-1024x683.jpg","full":"https://bpando.org/wp-content/uploads/Moriarty-Events-Branding-Folder-Business-Card-Bond-London-BPO.jpg","page":"https://bpando.org/","title":"Moriarty by Bond","firstSeen":1797530323175},
+  {"src":"https://bpando.org/wp-content/uploads/07-Ediya-Beanist-Branding-Packaging-Korea-Studio-fnt-BPO-1024x682.jpg","full":"https://bpando.org/wp-content/uploads/07-Ediya-Beanist-Branding-Packaging-Korea-Studio-fnt-BPO.jpg","page":"https://bpando.org/","title":"Ediya Beanist by Studio fnt","firstSeen":1797530323175},
   {"src":"https://bpando.org/wp-content/uploads/bonniers-konsthall-bold-scandinavia-dare-to-believe-typography.mp4","full":"https://bpando.org/wp-content/uploads/bonniers-konsthall-bold-scandinavia-dare-to-believe-typography.mp4","page":"https://bpando.org/","title":null,"firstSeen":1797449405851},
   {"src":"https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif","full":"https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange.avif","page":"https://bpando.org/","title":"Bold Scandinavia's sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall","firstSeen":1797449405851},
   {"src":"https://bpando.org/wp-content/uploads/2-Str%C3%B6mma-Arkipelag-Print-25AH-Property-Branding-Sweden-BPO-1024x677.jpg","full":"https://bpando.org/wp-content/uploads/2-Str%C3%B6mma-Arkipelag-Print-25AH-Property-Branding-Sweden-BPO.jpg","page":"https://bpando.org/","title":"Strömma Arkipelag by 25ah","firstSeen":1797449405851},
