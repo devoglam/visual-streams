@@ -21,12 +21,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 1. Visit the sites, save what was found, and package the website
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -46,8 +44,28 @@ jobs:
             git push || echo "Couldn't save image history this time; the site will still publish."
           fi
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
-      - id: deployment
+
+  # 2. Publish it. GitHub's artifact service sometimes isn't ready the moment the
+  #    upload finishes, so wait briefly and try a second time before giving up.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.second.outputs.page_url || steps.first.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: first
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait a moment before retrying
+        if: steps.first.outcome == 'failure'
+        run: sleep 60
+      - name: Publish (second try)
+        id: second
+        if: steps.first.outcome == 'failure'
         uses: actions/deploy-pages@v4
