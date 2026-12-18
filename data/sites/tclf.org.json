@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"tclf.org","fetchedAt":1797530131863,"discoveredAt":1797530131336,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"tclf.org","fetchedAt":1797623133987,"discoveredAt":1797623133078,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2025-10/Schjetnan%2CMario_headshot.jpg?itok=BBmoOdXM","full":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2025-10/Schjetnan%2CMario_headshot.jpg?itok=BBmoOdXM","page":"https://www.tclf.org/","title":null,"firstSeen":1797623133987},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-12/PromenadeRendering_2026.png?itok=Z2QJOidy","full":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-12/PromenadeRendering_2026.png?itok=Z2QJOidy","page":"https://www.tclf.org/","title":null,"firstSeen":1797449257299},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-11/AnneSpirnOrlahHistoryshoot_2025_CharlesABirnbaum_Sig.jpg?itok=hSLg1HW5","full":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-11/AnneSpirnOrlahHistoryshoot_2025_CharlesABirnbaum_Sig.jpg?itok=hSLg1HW5","page":"https://www.tclf.org/","title":null,"firstSeen":1797449257299},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-11/olmsted_1.jpg?itok=fVoMF_6y","full":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-11/olmsted_1.jpg?itok=fVoMF_6y","page":"https://www.tclf.org/","title":"Olmsted","firstSeen":1797348333860},

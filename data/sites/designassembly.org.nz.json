@@ -1,10 +1,14 @@
 {
- "meta": {"domain":"designassembly.org.nz","fetchedAt":1797530330710,"discoveredAt":1797530312719,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"designassembly.org.nz","fetchedAt":1797623325820,"discoveredAt":1797623285344,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/FFTF-1024x512.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/FFTF.png","page":"https://designassembly.org.nz/2026/12/18/meri-kirihimete-5/","title":"Meri Kirihimete","firstSeen":1797532200000},
+  {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/New-friends-1024x512.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/New-friends.png","page":"https://designassembly.org.nz/2026/12/18/meri-kirihimete-5/","title":"Meri Kirihimete","firstSeen":1797532200000},
+  {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/Events-1024x512.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/Events.png","page":"https://designassembly.org.nz/2026/12/18/meri-kirihimete-5/","title":"Meri Kirihimete","firstSeen":1797532200000},
+  {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/Five-min-with-1024x512.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/Five-min-with.png","page":"https://designassembly.org.nz/2026/12/18/meri-kirihimete-5/","title":"Meri Kirihimete","firstSeen":1797532200000},
   {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/AKL-Coffee-Club-Jan-27-1024x1024.png","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/AKL-Coffee-Club-Jan-27.png","page":"https://designassembly.org.nz/","title":null,"firstSeen":1797530330710},
   {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/onfire-design-arch-brew-works-packaging-nz_1080-x-1080-1024x1024.jpg","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/onfire-design-arch-brew-works-packaging-nz_1080-x-1080.jpg","page":"https://designassembly.org.nz/","title":null,"firstSeen":1797449417898},
   {"src":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/onfire-design-arch-brew-works-packaging-nz_1440-x-960-1024x683.jpg","full":"https://fl-designassembly-media.s3.amazonaws.com/uploads/2026/12/onfire-design-arch-brew-works-packaging-nz_1440-x-960.jpg","page":"https://designassembly.org.nz/2026/12/16/fresh-from-the-field-arch-brew-works-by-onfire-design/","title":"Fresh From The Field: Arch Brew Works – By Onfire Design","firstSeen":1797359400000},

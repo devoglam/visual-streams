@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"sterlingbrands.com","fetchedAt":1797530140978,"discoveredAt":1797092467204,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"sterlingbrands.com","fetchedAt":1797623139221,"discoveredAt":1797623138484,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
