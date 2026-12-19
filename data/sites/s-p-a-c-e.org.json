@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"s-p-a-c-e.org","fetchedAt":1797623185470,"discoveredAt":1797530199815,"furniture":[],"ok":false,"error":"ETIMEDOUT","issue":"unreachable","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"s-p-a-c-e.org","fetchedAt":1797707279325,"discoveredAt":1797707276884,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

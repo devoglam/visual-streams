@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"studioha.com","fetchedAt":1797623156756,"discoveredAt":1797530160636,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"studioha.com","fetchedAt":1797707253504,"discoveredAt":1797530160636,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
