@@ -1,10 +1,13 @@
 {
- "meta": {"domain":"bpando.org","fetchedAt":1797707375740,"discoveredAt":1797707364294,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"bpando.org","fetchedAt":1797787505898,"discoveredAt":1797787491595,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://bpando.org/wp-content/uploads/00-Oddity-Fragrance-Branding-Packaging-by-Oddity-Studio-BPO-1024x758.jpg","full":"https://bpando.org/wp-content/uploads/00-Oddity-Fragrance-Branding-Packaging-by-Oddity-Studio-BPO.jpg","page":"https://bpando.org/","title":".Oddity Fragrance by .Oddity Studio","firstSeen":1797787505898},
+  {"src":"https://bpando.org/wp-content/uploads/Best-Branding-Packaging-December-2017-1024x679.jpg","full":"https://bpando.org/wp-content/uploads/Best-Branding-Packaging-December-2017.jpg","page":"https://bpando.org/","title":"The Best of BP&O — December 2017","firstSeen":1797787505898},
+  {"src":"https://bpando.org/wp-content/uploads/The-Best-Book-Magazine-Design-2018-1024x679.jpg","full":"https://bpando.org/wp-content/uploads/The-Best-Book-Magazine-Design-2018.jpg","page":"https://bpando.org/","title":"The Best of BP&O — Books & Magazines of 2018","firstSeen":1797787505898},
   {"src":"https://bpando.org/wp-content/uploads/4-Coffee-Branding-Dark-Arts-Coffee-Packaging-NOT-WiedenKennedy-BPO-Review-1024x576.jpg","full":"https://bpando.org/wp-content/uploads/4-Coffee-Branding-Dark-Arts-Coffee-Packaging-NOT-WiedenKennedy-BPO-Review.jpg","page":"https://bpando.org/","title":"Dark Arts Coffee by NOT Wieden+Kennedy","firstSeen":1797707375740},
   {"src":"https://bpando.org/wp-content/uploads/4-Art-Book-Design-White-Rabbit-Collection-Chinese-Art-by-TOKO-Australia-BPO-1024x647.jpg","full":"https://bpando.org/wp-content/uploads/4-Art-Book-Design-White-Rabbit-Collection-Chinese-Art-by-TOKO-Australia-BPO.jpg","page":"https://bpando.org/","title":"White Rabbit Collection by Toko","firstSeen":1797707375740},
   {"src":"https://bpando.org/wp-content/uploads/0-Next-Steps-Studio-Dumbar-kinetic-Type-Branding-Motion-Graphics-BPO-1024x573.png","full":"https://bpando.org/wp-content/uploads/0-Next-Steps-Studio-Dumbar-kinetic-Type-Branding-Motion-Graphics-BPO.png","page":"https://bpando.org/","title":"Next Steps by Studio Dumbar/DEPT","firstSeen":1797707375740},
