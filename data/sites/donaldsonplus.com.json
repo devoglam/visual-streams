@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"donaldsonplus.com","fetchedAt":1797787381366,"discoveredAt":1797209703624,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"donaldsonplus.com","fetchedAt":1797866419917,"discoveredAt":1797209703624,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

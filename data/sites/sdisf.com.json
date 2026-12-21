@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"sdisf.com","fetchedAt":1797787379508,"discoveredAt":1797209702882,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"sdisf.com","fetchedAt":1797866417297,"discoveredAt":1797209702882,"furniture":[],"ok":false,"error":"HTTP 503","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

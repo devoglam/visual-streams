@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"we-heart.com","fetchedAt":1797787368886,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"we-heart.com","fetchedAt":1797866402334,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.we-heart.com/upload-images/elpasonyc1366.jpg","full":"https://www.we-heart.com/upload-images/elpasonyc1366.jpg","page":"https://www.we-heart.com/2026/12/21/el-paso-east-harlem-new-york-mexican-restaurant-rodrigo-abrajan/","title":"El Paso, New York","firstSeen":1797834398000},
   {"src":"https://www.we-heart.com/upload-images/sanfranciscomoving1366.jpg","full":"https://www.we-heart.com/upload-images/sanfranciscomoving1366.jpg","page":"https://www.we-heart.com/2026/12/18/moving-day-in-san-francisco-permits-parking-hills/","title":"Moving Day in San Francisco","firstSeen":1797605249000},
   {"src":"https://www.we-heart.com/upload-images/thejulycapelstreet1366.jpg","full":"https://www.we-heart.com/upload-images/thejulycapelstreet1366.jpg","page":"https://www.we-heart.com/2026/12/18/the-july-dublin-capel-street-design-aparthotel-fettle/","title":"The July Dublin Capel Street","firstSeen":1797583888000},
   {"src":"https://www.we-heart.com/upload-images/londonse1renting1366.jpg","full":"https://www.we-heart.com/upload-images/londonse1renting1366.jpg","page":"https://www.we-heart.com/2026/12/17/renting-in-london-se1-design-lovers-guide/","title":"Renting in London SE1: A Design Lover’s Guide to Shad Thames and Bermondsey","firstSeen":1797537199000},
