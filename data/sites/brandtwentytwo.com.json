@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"brandtwentytwo.com","fetchedAt":1797866425016,"discoveredAt":1797787382969,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"brandtwentytwo.com","fetchedAt":1797967208060,"discoveredAt":1797967206800,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

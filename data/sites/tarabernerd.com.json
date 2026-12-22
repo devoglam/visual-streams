@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"tarabernerd.com","fetchedAt":1797866434979,"discoveredAt":1797707261148,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"tarabernerd.com","fetchedAt":1797967223372,"discoveredAt":1797967217824,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

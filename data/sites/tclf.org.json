@@ -1,12 +1,14 @@
 {
- "meta": {"domain":"tclf.org","fetchedAt":1797866402555,"discoveredAt":1797866402280,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"tclf.org","fetchedAt":1797967187598,"discoveredAt":1797967186486,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
-  {"src":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-06/East%20Potomac%20Park%20Reimagined_Sig.jpg?itok=IrAzsYxe","full":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-06/East%20Potomac%20Park%20Reimagined_Sig.jpg?itok=IrAzsYxe","page":"https://www.tclf.org/","title":null,"firstSeen":1797707233025},
+  {"src":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-12/Promenade%20Rendering_sig_02.jpg?itok=UhiE4a_p","full":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-12/Promenade%20Rendering_sig_02.jpg?itok=UhiE4a_p","page":"https://www.tclf.org/","title":null,"firstSeen":1797967187598},
+  {"src":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-04/NY_Garrison_Boscobel_Photo%20by%20Jamie%20Martorano_hero_01.jpg?itok=Yptfv_Mi","full":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-04/NY_Garrison_Boscobel_Photo%20by%20Jamie%20Martorano_hero_01.jpg?itok=Yptfv_Mi","page":"https://www.tclf.org/","title":null,"firstSeen":1797967187598},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_870x490/public/2026-12/PromenadeRendering_2026.png?itok=7tYZrZk3","full":"https://www.tclf.org/sites/default/files/styles/crop_870x490/public/2026-12/PromenadeRendering_2026.png?itok=7tYZrZk3","page":"https://www.tclf.org/","title":null,"firstSeen":1797707233025},
+  {"src":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-06/East%20Potomac%20Park%20Reimagined_Sig.jpg?itok=IrAzsYxe","full":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-06/East%20Potomac%20Park%20Reimagined_Sig.jpg?itok=IrAzsYxe","page":"https://www.tclf.org/","title":null,"firstSeen":1797707233025},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2025-10/Schjetnan%2CMario_headshot.jpg?itok=BBmoOdXM","full":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2025-10/Schjetnan%2CMario_headshot.jpg?itok=BBmoOdXM","page":"https://www.tclf.org/","title":null,"firstSeen":1797623133987},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-11/AnneSpirnOrlahHistoryshoot_2025_CharlesABirnbaum_Sig.jpg?itok=hSLg1HW5","full":"https://www.tclf.org/sites/default/files/styles/crop_570x320/public/2026-11/AnneSpirnOrlahHistoryshoot_2025_CharlesABirnbaum_Sig.jpg?itok=hSLg1HW5","page":"https://www.tclf.org/","title":null,"firstSeen":1797449257299},
   {"src":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-12/PromenadeRendering_2026.png?itok=Z2QJOidy","full":"https://www.tclf.org/sites/default/files/styles/crop_370x278/public/2026-12/PromenadeRendering_2026.png?itok=Z2QJOidy","page":"https://www.tclf.org/","title":null,"firstSeen":1797449257299},

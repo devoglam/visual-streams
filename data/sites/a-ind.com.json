@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"a-ind.com","fetchedAt":1797866434884,"discoveredAt":1797707261255,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"a-ind.com","fetchedAt":1797967219656,"discoveredAt":1797967217619,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

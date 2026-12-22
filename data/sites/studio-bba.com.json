@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"studio-bba.com","fetchedAt":1797866438162,"discoveredAt":1797530177734,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"studio-bba.com","fetchedAt":1797967230910,"discoveredAt":1797967224195,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
