@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"supercreative.co","fetchedAt":1797967203572,"discoveredAt":1797967196884,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":5,"visited":5,"remaining":0}},
+ "meta": {"domain":"supercreative.co","fetchedAt":1798052385178,"discoveredAt":1797967196884,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":5,"visited":5,"remaining":0}},
  "visited": {"https://www.supercreative.co/pottery-with-a-purpose-branding":1797967196884,"https://www.supercreative.co/celia-bai-ceramics":1797967196884,"https://www.supercreative.co/the-garden-company":1797967196884,"https://www.supercreative.co/goldies-rotisserie":1797967196884,"https://www.supercreative.co/toppagreat":1797967196884},
  "pending": [
 

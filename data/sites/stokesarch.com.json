@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"stokesarch.com","fetchedAt":1797967202620,"discoveredAt":1797967201345,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":5,"visited":5,"remaining":0}},
+ "meta": {"domain":"stokesarch.com","fetchedAt":1798052383988,"discoveredAt":1797967201345,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":5,"visited":5,"remaining":0}},
  "visited": {"http://www.stokesarch.com/stay":1797866416118,"http://www.stokesarch.com/play":1797866416118,"http://www.stokesarch.com/eat":1797866416118,"http://www.stokesarch.com/meet":1797866416118,"http://www.stokesarch.com/sip":1797866416118},
  "pending": [
 
