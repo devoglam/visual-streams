@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"studioko.fr","fetchedAt":1798052439397,"discoveredAt":1798052437883,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"studioko.fr","fetchedAt":1798137994446,"discoveredAt":1798052437883,"furniture":[],"ok":false,"error":"UND_ERR_CONNECT_TIMEOUT","issue":"unreachable","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
