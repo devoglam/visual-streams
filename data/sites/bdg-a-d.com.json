@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"bdg-a-d.com","fetchedAt":1798137892774,"discoveredAt":1797967203818,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"bdg-a-d.com","fetchedAt":1798224233763,"discoveredAt":1797967203818,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

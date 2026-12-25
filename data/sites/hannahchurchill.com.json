@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"hannahchurchill.com","fetchedAt":1798137910570,"discoveredAt":1798052396067,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"hannahchurchill.com","fetchedAt":1798224253558,"discoveredAt":1798224248437,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":"https://www.hcreates.design/","projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
