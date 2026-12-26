@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"gon-architects.com","fetchedAt":1798224346667,"discoveredAt":1798224339348,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"gon-architects.com","fetchedAt":1798306926160,"discoveredAt":1798306919112,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://gon-architects.com/wp-content/uploads/2023/02/tango_9--1024x505.jpg","full":"https://gon-architects.com/wp-content/uploads/2023/02/tango_9-.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1798306926160},
   {"src":"https://gon-architects.com/wp-content/uploads/2022/05/220506-gon-limenita-092-1002x1024.jpg","full":"https://gon-architects.com/wp-content/uploads/2022/05/220506-gon-limenita-092.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1798052484142},
   {"src":"https://gon-architects.com/wp-content/uploads/2025/11/casa-binome-_-028-1024x538.jpg","full":"https://gon-architects.com/wp-content/uploads/2025/11/casa-binome-_-028.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1797967338589},
   {"src":"https://gon-architects.com/wp-content/uploads/2021/06/210513-gon-sol-006-1024x755.jpg","full":"https://gon-architects.com/wp-content/uploads/2021/06/210513-gon-sol-006.jpg","page":"https://gon-architects.com/","title":null,"firstSeen":1797787487924},

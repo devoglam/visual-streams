@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"bpando.org","fetchedAt":1798224386070,"discoveredAt":1798224376488,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"bpando.org","fetchedAt":1798306955803,"discoveredAt":1798306947086,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://bpando.org/wp-content/uploads/00-Jackalope-Hotels-Branding-Print-Menus-Stationery-Fabio-Ongarato-Design-Australia-BPO-1024x666.jpg","full":"https://bpando.org/wp-content/uploads/00-Jackalope-Hotels-Branding-Print-Menus-Stationery-Fabio-Ongarato-Design-Australia-BPO.jpg","page":"https://bpando.org/","title":"Jackalope Hotels by Fabio Ongarato Design","firstSeen":1798306955803},
+  {"src":"https://bpando.org/wp-content/uploads/George-and-Powlett-Branding-Print-Brochure-Studio-Brave-Australia-BPO-1024x683.jpg","full":"https://bpando.org/wp-content/uploads/George-and-Powlett-Branding-Print-Brochure-Studio-Brave-Australia-BPO.jpg","page":"https://bpando.org/","title":"George + Powlett by Studio Brave","firstSeen":1798306955803},
   {"src":"https://bpando.org/wp-content/uploads/2-And-Sons-Branding-Chocolatiers-Packaging-Base-Design-USA-BPO-1024x681.jpg","full":"https://bpando.org/wp-content/uploads/2-And-Sons-Branding-Chocolatiers-Packaging-Base-Design-USA-BPO.jpg","page":"https://bpando.org/","title":"andSons Chocolatiers by Base Design","firstSeen":1798224386070},
   {"src":"https://bpando.org/wp-content/uploads/2-Office-US-Manual-Print-Publication-Editorial-Design-Natasha-Jen-Pentagram-BPO-1024x683.jpg","full":"https://bpando.org/wp-content/uploads/2-Office-US-Manual-Print-Publication-Editorial-Design-Natasha-Jen-Pentagram-BPO.jpg","page":"https://bpando.org/","title":"OfficeUS Manual by Pentagram","firstSeen":1798224386070},
   {"src":"https://bpando.org/wp-content/uploads/01-Lorod-Branding-Wordmark-Pentagram-Natasha-Jen-New-York-USA-BPO-1024x682.jpg","full":"https://bpando.org/wp-content/uploads/01-Lorod-Branding-Wordmark-Pentagram-Natasha-Jen-New-York-USA-BPO.jpg","page":"https://bpando.org/","title":"Lorod by Pentagram's Natasha Jen","firstSeen":1798138049724},
