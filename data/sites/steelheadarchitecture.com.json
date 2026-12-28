@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"steelheadarchitecture.com","fetchedAt":1798400841799,"discoveredAt":1798400840077,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":"https://steelheadarchitecture.com/","projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"steelheadarchitecture.com","fetchedAt":1798496893624,"discoveredAt":1798400840077,"furniture":[],"ok":false,"error":"ENOTFOUND","issue":"unreachable","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 

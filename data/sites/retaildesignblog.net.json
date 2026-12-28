@@ -1,12 +1,15 @@
 {
- "meta": {"domain":"retaildesignblog.net","fetchedAt":1798401027994,"discoveredAt":1798401009697,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"retaildesignblog.net","fetchedAt":1798497044001,"discoveredAt":1798497029432,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
-  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Matfe-Soda-Factory-by-Mai-Vu-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Matfe-Soda-Factory-by-Mai-Vu-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798052489890},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/DOFFEAU-by-OHG-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/DOFFEAU-by-OHG-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798497044001},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Alaverdi-Resort-by-Surgula-Studio-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Alaverdi-Resort-by-Surgula-Studio-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798497044001},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Aesop-store-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Aesop-store-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798497044001},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Super-Game-Company-Offices-by-IDC-LAB-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Super-Game-Company-Offices-by-IDC-LAB-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798052489890},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Matfe-Soda-Factory-by-Mai-Vu-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Matfe-Soda-Factory-by-Mai-Vu-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798052489890},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Alexander-McQueen-store-by-William-Russell-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Alexander-McQueen-store-by-William-Russell-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798052489890},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Baat-Boutique-Hotel-and-Tarn-Restaurant-Ayutthaya-by-BodinChapa-Architects-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Baat-Boutique-Hotel-and-Tarn-Restaurant-Ayutthaya-by-BodinChapa-Architects-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798052489890},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Captain-George-Flavor-Museum-by-SomeThoughts-01-1536x1024.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Captain-George-Flavor-Museum-by-SomeThoughts-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798052489890},

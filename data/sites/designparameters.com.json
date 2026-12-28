@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"designparameters.com","fetchedAt":1798400837397,"discoveredAt":1798400836446,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"designparameters.com","fetchedAt":1798496891576,"discoveredAt":1798496889922,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.designparameters.com/photos/jetset-1.jpg","full":"https://www.designparameters.com/photos/jetset-1.jpg","page":"https://www.designparameters.com/","title":null,"firstSeen":1798496891576},
   {"src":"https://static.wixstatic.com/media/8a8aa2_e3be8970545d40468a4d868ba07f86b1%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/8a8aa2_e3be8970545d40468a4d868ba07f86b1%7Emv2.jpg","full":"https://static.wixstatic.com/media/8a8aa2_e3be8970545d40468a4d868ba07f86b1%7Emv2.jpg","page":"https://www.designparameters.com/","title":null,"firstSeen":1794507188778},
   {"src":"https://static.wixstatic.com/media/8a8aa2_21001378b00e46b1be9e31881c152c0a~mv2.jpg/v1/fill/w_288,h_161,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8a8aa2_21001378b00e46b1be9e31881c152c0a~mv2.jpg","full":"https://static.wixstatic.com/media/8a8aa2_21001378b00e46b1be9e31881c152c0a~mv2.jpg","page":"https://www.designparameters.com/","title":null,"firstSeen":1794507188778},
   {"src":"https://static.wixstatic.com/media/8a8aa2_ab3c4789107e455195626ca487234c29~mv2.jpg/v1/fill/w_485,h_360,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/JSP%20Bridgeland.jpg","full":"https://static.wixstatic.com/media/8a8aa2_ab3c4789107e455195626ca487234c29~mv2.jpg","page":"https://www.designparameters.com/","title":"JSP Bridgeland.jpg","firstSeen":1794507188778},

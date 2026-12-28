@@ -1,5 +1,5 @@
 {
- "meta": {"fetchedAt":1798401202000,"ok":false,"error":"UND_ERR_CONNECT_TIMEOUT","domain":"born-raised.com.au","issue":"unreachable","movedTo":null},
+ "meta": {"fetchedAt":1798497189342,"ok":false,"error":"EAI_AGAIN","domain":"born-raised.com.au","issue":"unreachable","movedTo":null},
  "visited": {},
  "pending": [
 
