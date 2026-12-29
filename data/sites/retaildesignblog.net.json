@@ -1,10 +1,14 @@
 {
- "meta": {"domain":"retaildesignblog.net","fetchedAt":1798497044001,"discoveredAt":1798497029432,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"retaildesignblog.net","fetchedAt":1798587693710,"discoveredAt":1798587677100,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/De-Par-En-Par-by-Estudio-Manzana-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/De-Par-En-Par-by-Estudio-Manzana-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Cote-Bougie-Flagship-Store-by-Benhamou-Studio-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Cote-Bougie-Flagship-Store-by-Benhamou-Studio-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/madhappy-store-by-PLAYLAB-INC-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/madhappy-store-by-PLAYLAB-INC-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Portobella-Restaurant-by-AZUL-Bureau-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Portobella-Restaurant-by-AZUL-Bureau-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/DOFFEAU-by-OHG-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/DOFFEAU-by-OHG-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798497044001},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Alaverdi-Resort-by-Surgula-Studio-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Alaverdi-Resort-by-Surgula-Studio-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798497044001},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Aesop-store-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Aesop-store-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798497044001},

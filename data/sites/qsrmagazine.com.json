@@ -1,10 +1,14 @@
 {
- "meta": {"domain":"qsrmagazine.com","fetchedAt":1798496884656,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"qsrmagazine.com","fetchedAt":1798587520887,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/starbucksfood.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/starbucksfood.jpg","page":"https://www.qsrmagazine.com/story/starbucks-sees-growth-opportunity-in-its-6-billion-food-business/","title":"Starbucks Sees Growth Opportunity in its $6 Billion Food Business","firstSeen":1798587052000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/scooterscoffeeprotein.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/scooterscoffeeprotein.jpg","page":"https://www.qsrmagazine.com/news/scooters-coffee-launches-three-new-blended-protein-drinks/","title":"Scooter’s Coffee Launches Three New Blended Protein Drinks","firstSeen":1798585551000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/parisbaguettemenu.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/parisbaguettemenu.jpg","page":"https://www.qsrmagazine.com/news/paris-baguette-launches-croissant-bagel-mashup-in-two-savory-varieties/","title":"Paris Baguette Launches Croissant-Bagel Mashup in Two Savory Varieties","firstSeen":1798584356000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/cariboucoffeeandeggwhitebites.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/cariboucoffeeandeggwhitebites.jpg","page":"https://www.qsrmagazine.com/news/caribou-coffee-launches-protein-lattes-and-egg-white-bites/","title":"Caribou Coffee Launches Protein Lattes and Egg White Bites","firstSeen":1798584145000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/BlakeJ.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/BlakeJ.jpg","page":"https://www.qsrmagazine.com/news/hteao-appoints-blake-johnson-chief-marketing-officer/","title":"HTeaO Appoints Blake Johnson Chief Marketing Officer","firstSeen":1798477468000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/QSRUncutwide.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/QSRUncutwide.jpg","page":"https://www.qsrmagazine.com/story/qsr-uncuts-5-most-listened-to-podcasts-of-2026/","title":"QSR Uncut's 5 Most-Listened to Podcasts of 2026","firstSeen":1798474445000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/chickenshackfood.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/chickenshackfood.jpg","page":"https://www.qsrmagazine.com/story/chicken-shack-has-national-ambitions-after-70-years-in-detroit/","title":"Chicken Shack Has National Ambitions After 70 Years in Detroit","firstSeen":1798472153000},
