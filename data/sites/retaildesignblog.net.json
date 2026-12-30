@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"retaildesignblog.net","fetchedAt":1798587693710,"discoveredAt":1798587677100,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"retaildesignblog.net","fetchedAt":1798674055833,"discoveredAt":1798674040149,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/DA_SKURATOV_001-1-1536x1152.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/DA_SKURATOV_001-1.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798674055833},
+  {"src":"https://retaildesignblog.net/wp-content/uploads/2026/11/budni-01-1536x1202.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/11/budni-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798674055833},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/De-Par-En-Par-by-Estudio-Manzana-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/De-Par-En-Par-by-Estudio-Manzana-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/Cote-Bougie-Flagship-Store-by-Benhamou-Studio-01.png","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/Cote-Bougie-Flagship-Store-by-Benhamou-Studio-01.png","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},
   {"src":"https://retaildesignblog.net/wp-content/uploads/2026/12/madhappy-store-by-PLAYLAB-INC-01.jpg","full":"https://retaildesignblog.net/wp-content/uploads/2026/12/madhappy-store-by-PLAYLAB-INC-01.jpg","page":"https://retaildesignblog.net/","title":null,"firstSeen":1798587693710},

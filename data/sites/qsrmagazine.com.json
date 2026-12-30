@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"qsrmagazine.com","fetchedAt":1798587520887,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
+ "meta": {"domain":"qsrmagazine.com","fetchedAt":1798673893866,"discoveredAt":0,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2025/07/Barista-2.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2025/07/Barista-2.jpg","page":"https://www.qsrmagazine.com/story/from-claims-data-to-safer-shifts-a-guide-for-quick-service-operators/","title":"From Claims Data to Safer Shifts: A Guide for Quick-Service Operators","firstSeen":1798636804000},
+  {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/kfcdoomsday.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/kfcdoomsday.jpg","page":"https://www.qsrmagazine.com/story/inside-kfc-globals-deal-with-doctor-doom-the-biggest-collaboration-in-its-history/","title":"Inside KFC Global's Deal with Doctor Doom, the Biggest Collaboration in its History","firstSeen":1798587296000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/starbucksfood.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/starbucksfood.jpg","page":"https://www.qsrmagazine.com/story/starbucks-sees-growth-opportunity-in-its-6-billion-food-business/","title":"Starbucks Sees Growth Opportunity in its $6 Billion Food Business","firstSeen":1798587052000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/scooterscoffeeprotein.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/scooterscoffeeprotein.jpg","page":"https://www.qsrmagazine.com/news/scooters-coffee-launches-three-new-blended-protein-drinks/","title":"Scooter’s Coffee Launches Three New Blended Protein Drinks","firstSeen":1798585551000},
   {"src":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/parisbaguettemenu.jpg","full":"https://www.qsrmagazine.com/wp-content/uploads/2026/12/parisbaguettemenu.jpg","page":"https://www.qsrmagazine.com/news/paris-baguette-launches-croissant-bagel-mashup-in-two-savory-varieties/","title":"Paris Baguette Launches Croissant-Bagel Mashup in Two Savory Varieties","firstSeen":1798584356000},

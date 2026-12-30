@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"durhamstudio.com","fetchedAt":1798587540597,"discoveredAt":1798400845599,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":6,"visited":6,"remaining":0}},
+ "meta": {"domain":"durhamstudio.com","fetchedAt":1798673908601,"discoveredAt":1798400845599,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":6,"visited":6,"remaining":0}},
  "visited": {"https://www.durhamstudio.com/work/pg-beautynexus":1798400845599,"https://www.durhamstudio.com/work/packard-proof":1798400845599,"https://www.durhamstudio.com/work/columbia-creek-tennessee-whiskey":1798400845599,"https://www.durhamstudio.com/work/sparkhaus":1798400845599,"https://www.durhamstudio.com/discover":1798400845599,"https://www.durhamstudio.com/disclose":1798400845599},
  "pending": [
 
