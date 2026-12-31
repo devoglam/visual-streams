@@ -1,10 +1,14 @@
 {
- "meta": {"domain":"bpando.org","fetchedAt":1798674057844,"discoveredAt":1798674043861,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"bpando.org","fetchedAt":1798760374652,"discoveredAt":1798760365995,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://bpando.org/wp-content/uploads/luso-bulletproof-glass-bottle-video.mp4","full":"https://bpando.org/wp-content/uploads/luso-bulletproof-glass-bottle-video.mp4","page":"https://bpando.org/","title":null,"firstSeen":1798760374652},
+  {"src":"https://bpando.org/wp-content/uploads/6-Expensify-Expense-Reporting-Software-Branding-Illustration-The-Collected-Works-2023-BPO-1024x574.jpg","full":"https://bpando.org/wp-content/uploads/6-Expensify-Expense-Reporting-Software-Branding-Illustration-The-Collected-Works-2023-BPO.jpg","page":"https://bpando.org/","title":"Expensify by The Collected Works","firstSeen":1798760374652},
+  {"src":"https://bpando.org/wp-content/uploads/Don-Alonso-de-Suqu%C3%ADa-by-Carlos-Bermudez-Albert-Porta-Guillem-Casasus-Book-Design-Barcelona-Spain-BPO-1024x683.jpg","full":"https://bpando.org/wp-content/uploads/Don-Alonso-de-Suqu%C3%ADa-by-Carlos-Bermudez-Albert-Porta-Guillem-Casasus-Book-Design-Barcelona-Spain-BPO.jpg","page":"https://bpando.org/","title":"Don Alonso de Suquía by Bermudez, Porta & Casasus","firstSeen":1798760374652},
+  {"src":"https://bpando.org/wp-content/uploads/7-Sigma-Japanese-Camera-Manufacturer-Branding-Art-Direction-Packaging-Stockholm-Design-Lab%E2%80%93BPO-1024x576.jpg","full":"https://bpando.org/wp-content/uploads/7-Sigma-Japanese-Camera-Manufacturer-Branding-Art-Direction-Packaging-Stockholm-Design-Lab%E2%80%93BPO.jpg","page":"https://bpando.org/","title":"Sigma by Stockholm Design Lab","firstSeen":1798760374652},
   {"src":"https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites-animation.mp4","full":"https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites-animation.mp4","page":"https://bpando.org/","title":null,"firstSeen":1798674057844},
   {"src":"https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites-1024x682.jpg","full":"https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites.jpg","page":"https://bpando.org/","title":"The Best Branding of 2026: BP&O’s Ten Favourites","firstSeen":1798674057844},
   {"src":"https://bpando.org/wp-content/uploads/3-Energy-Drink-Branding-YATE-Packaging-Herefor-BPO-Review-1024x576.jpg","full":"https://bpando.org/wp-content/uploads/3-Energy-Drink-Branding-YATE-Packaging-Herefor-BPO-Review.jpg","page":"https://bpando.org/","title":"Yaté by Herefor","firstSeen":1798674057844},
