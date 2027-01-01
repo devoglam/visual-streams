@@ -1,10 +1,11 @@
 {
- "meta": {"domain":"dezeen.com","fetchedAt":1798760234021,"discoveredAt":1797348378318,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{"found":6,"visited":6,"remaining":0}},
+ "meta": {"domain":"dezeen.com","fetchedAt":1798846647032,"discoveredAt":1797348378318,"furniture":[],"ok":true,"error":null,"issue":"feed-only","movedTo":null,"projects":{"found":6,"visited":6,"remaining":0}},
  "visited": {"https://www.dezeen.com/architecture/https&":1795051538004,"https://www.dezeen.com/interiors/https&":1795051538004,"https://www.dezeen.com/design/furniture":1795051538004,"https://www.dezeen.com/design/https&":1795051538004,"https://www.dezeen.com/interiors/page/2":1795505586433,"https://www.dezeen.com/interiors/page/50":1795505586433},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://static-2026.dezeen.com/uploads/2026/12/sq-lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_5-1024x1024.jpg","full":"https://static-2026.dezeen.com/uploads/2026/12/sq-lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_5.jpg","page":"https://www.dezeen.com/2027/01/01/happy-new-year-2027/","title":"Happy new year from Dezeen!","firstSeen":1798783200000},
   {"src":"https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1-1024x1024.jpg","full":"https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1.jpg","page":"https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/","title":"UNS designs Baku pedestrian bridge to bolster city's \"social life\"","firstSeen":1798714800000},
   {"src":"https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge_dezeen_2364_col_5-1024x683.jpg","full":"https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge_dezeen_2364_col_5.jpg","page":"https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/","title":"UNS designs Baku pedestrian bridge to bolster city's \"social life\"","firstSeen":1798714800000},
   {"src":"https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge_dezeen_2364_col_0-1025x1536.jpg","full":"https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge_dezeen_2364_col_0-scaled.jpg","page":"https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/","title":"UNS designs Baku pedestrian bridge to bolster city's \"social life\"","firstSeen":1798714800000},
