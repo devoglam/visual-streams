@@ -1,10 +1,12 @@
 {
- "meta": {"domain":"shopdropdaily.com","fetchedAt":1798846673331,"discoveredAt":1798760269233,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"shopdropdaily.com","fetchedAt":1798920036419,"discoveredAt":1798920023672,"furniture":[],"ok":true,"error":null,"issue":null,"movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
  ],
  "images": [
+  {"src":"https://static.wixstatic.com/media/eec426_7082cedde6e840ea912f267488507cb4~mv2.webp/v1/fill/w_147,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/eec426_7082cedde6e840ea912f267488507cb4~mv2.webp","full":"https://static.wixstatic.com/media/eec426_7082cedde6e840ea912f267488507cb4~mv2.webp","page":"https://www.shopdropdaily.com/","title":"Lego-Shanghai-2.webp","firstSeen":1798920036419},
+  {"src":"https://static.wixstatic.com/media/eec426_3724b7f5f0174cabbbfe57e27a48a74b~mv2.jpg/v1/fill/w_901,h_598,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LEGO-Bloom-Exhibition-Shanghai5%20(1).jpg","full":"https://static.wixstatic.com/media/eec426_3724b7f5f0174cabbbfe57e27a48a74b~mv2.jpg","page":"https://www.shopdropdaily.com/","title":"LEGO-Bloom-Exhibition-Shanghai5 (1).jpg","firstSeen":1798920036419},
   {"src":"https://static.wixstatic.com/media/eec426_34d141431fab4753a9839e9034ea546c~mv2.jpg/v1/fill/w_101,h_124,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/eec426_34d141431fab4753a9839e9034ea546c~mv2.jpg","full":"https://static.wixstatic.com/media/eec426_34d141431fab4753a9839e9034ea546c~mv2.jpg","page":"https://www.shopdropdaily.com/","title":"783509299_18561011038078084_2368847845896664078_n.jpg","firstSeen":1798760272129},
   {"src":"https://static.wixstatic.com/media/eec426_7f49dbdce2b3468fa3f242b2bbbb31eb~mv2.jpg/v1/crop/x_0,y_718,w_1440,h_956/fill/w_901,h_598,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/783240991_18561022912078084_4335896889714216903_n.jpg","full":"https://static.wixstatic.com/media/eec426_7f49dbdce2b3468fa3f242b2bbbb31eb~mv2.jpg","page":"https://www.shopdropdaily.com/","title":"783240991_18561022912078084_4335896889714216903_n.jpg","firstSeen":1798760272129},
   {"src":"https://static.wixstatic.com/media/eec426_dfa8b83ad2e540c28bf18e64707afe20~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/eec426_dfa8b83ad2e540c28bf18e64707afe20~mv2.jpg","full":"https://static.wixstatic.com/media/eec426_dfa8b83ad2e540c28bf18e64707afe20~mv2.jpg","page":"https://www.shopdropdaily.com/","title":"Tables-GigiRigolatto-SaintTropez-260701-035.jpg","firstSeen":1798587589431},

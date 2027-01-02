@@ -1,5 +1,5 @@
 {
- "meta": {"domain":"arcturis.com","fetchedAt":1798846647967,"discoveredAt":1798760231519,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
+ "meta": {"domain":"arcturis.com","fetchedAt":1798919996433,"discoveredAt":1798760231519,"furniture":[],"ok":false,"error":"HTTP 429","issue":"blocked","movedTo":null,"projects":{"found":0,"visited":0,"remaining":0}},
  "visited": {},
  "pending": [
 
